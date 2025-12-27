@@ -5,7 +5,7 @@ export interface AskResponse {
 }
 
 export async function askQuestion(question: string): Promise<AskResponse> {
-  const response = await fetch("http://localhost:8000/ask", {
+  const response = await fetch("https://retail-assistant-backend-service-792366604403.us-central1.run.app/ask", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

@@ -4,7 +4,6 @@
 
 ## Overview
 
-Any additional information goes here
 
 The `Retail Insights Assistant` is a `GenAI-powered conversational analytics system` designed to query and summarize large-scale retail sales data (100GB+).
 It allows business users to ask `natural language questions` (e.g., “What is the total sales per year?”) and receive `accurate, explainable insights` backed by `BigQuery analytics`.

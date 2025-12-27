@@ -1,3 +1,4 @@
+
 PROJECT_ID = "private-gcp-459717"
 BQ_TABLE = "retail.amazon_sales_clean"
 LOCATION = "asia-south1"

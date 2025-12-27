@@ -3,8 +3,9 @@ from vertexai.preview.generative_models import GenerativeModel
 from utils.schema_cache import load_schema
 from utils.derived_dimensions import DERIVED_DIMENSIONS
 from config import GEMINI_MODEL, BQ_TABLE
-
+from llm.gemini_llm import get_gemini_llm
 model = GenerativeModel(GEMINI_MODEL)
+llm = get_gemini_llm()
 
 def sql_planner_agent():
     return Agent(
@@ -13,7 +14,7 @@ def sql_planner_agent():
         backstory="Senior data analyst with strong SQL and analytics knowledge",
         allow_delegation=False,
         verbose=True,
-        llm=lambda prompt: model.generate_content(prompt).text
+        llm=get_gemini_llm()
     )
 
 def generate_sql(question: str) -> str:
